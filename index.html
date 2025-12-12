@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Охорона тварин і рослин</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #eef7ff; /* світлий голубий */
+    }
+    header {
+      background: #1d75bd; /* синій */
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    nav a {
+      color: #d7edff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ffffff;
+      text-shadow: 0 0 5px #ffffff;
+    }
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      margin-top: 20px;
+      border-radius: 14px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      animation: fade 0.6s ease;
+    }
+    @keyframes fade { from {opacity: 0; transform: translateY(20px);} to {opacity: 1; transform: translateY(0);} }
+    h2 { color: #125a8c; }
+
+    .images {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 15px;
+    }
+    .images img {
+      width: 260px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .images img:hover {
+      transform: scale(1.06);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    }
+
+    .btn {
+      display: inline-block;
+      background: #1d75bd;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 10px;
+      text-decoration: none;
+      margin-top: 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover { background: #165a8f; }
+
+    footer {
+      text-align: center;
+      background: #1d75bd;
+      color: white;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    @media (max-width: 600px) { .images img { width: 100%; height: auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Охорона тварин і рослин</h1>
+    <nav>
+      <a href="#why">Чому важливо?</a>
+      <a href="#threats">Загрози</a>
+      <a href="#help">Як допомогти?</a>
+    </nav>
+  </header>
+
+  <section id="why">
+    <h2>Чому важливо охороняти природу?</h2>
+    <p>Тварини та рослини — основа стабільності екосистем. Вони очищують повітря, підтримують природний баланс та забезпечують різноманіття життя.</p>
+    <div class="images">
+      <img src="https://images.unsplash.com/photo-1501706362039-c6e08e3f9a3c" alt="Олень у лісі" />
+      <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e" alt="Зелений ліс" />
+    </div>
+    <a class="btn" href="#help">Дізнатись, як допомогти</a>
+  </section>
+
+  <section id="threats">
+    <h2>Загрози для тварин і рослин</h2>
+    <ul>
+      <li>Знищення природних середовищ</li>
+      <li>Забруднення довкілля</li>
+      <li>Браконьєрство</li>
+      <li>Кліматичні зміни</li>
+    </ul>
+    <div class="images">
+      <img src="https://images.unsplash.com/photo-1507034589631-9433cc6bc453" alt="Птах у природі" />
+      <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="Рослини зблизька" />
+    </div>
+  </section>
+
+  <section id="help">
+    <h2>Як можна допомогти?</h2>
+    <ul>
+      <li>Саджати дерева та рослини</li>
+      <li>Підтримувати природні парки та заповідники</li>
+      <li>Сортувати відходи</li>
+      <li>Поширювати знання про охорону природи</li>
+    </ul>
+    <div class="images">
+      <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe" alt="Люди садять дерево" />
+      <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef" alt="Заповідна територія" />
+    </div>
+    <a class="btn" href="#why">Повернутися нагору</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Охорона Природи • Збережімо планету разом</p>
+  </footer>
+</body>
+</html>
